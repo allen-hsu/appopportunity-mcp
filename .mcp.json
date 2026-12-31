@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "appopportunity": { "type": "http", "url": "https://appopportunity.com/mcp" }
+  }
+}

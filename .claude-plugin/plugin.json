@@ -1,0 +1,11 @@
+{
+  "name": "appopportunity",
+  "displayName": "AppOpportunity",
+  "version": "1.0.0",
+  "description": "Checks app ideas against App Store data and finds abandoned apps, open niches and build plans.",
+  "author": { "name": "AppOpportunity", "email": "support@appopportunity.com", "url": "https://appopportunity.com" },
+  "homepage": "https://appopportunity.com/connect",
+  "privacyPolicyUrl": "https://appopportunity.com/privacy",
+  "license": "MIT",
+  "keywords": ["app-store", "app-ideas", "ios", "market-research", "mcp"]
+}

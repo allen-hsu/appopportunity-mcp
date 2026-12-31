@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.appopportunity/app-ideas",
+  "title": "AppOpportunity: app ideas from App Store data",
+  "description": "Check an app idea, find abandoned apps and open niches, and read plans for apps worth building.",
+  "version": "1.3.0",
+  "websiteUrl": "https://appopportunity.com/connect",
+  "repository": {
+    "url": "https://github.com/allen-hsu/appopportunity-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://appopportunity.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://appopportunity.com/mcp"
+    }
+  ]
+}

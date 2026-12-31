@@ -1,0 +1,6 @@
+{
+  "name": "appopportunity",
+  "description": "App ideas from App Store data.",
+  "owner": { "name": "AppOpportunity", "email": "support@appopportunity.com" },
+  "plugins": [{ "name": "appopportunity", "source": "./", "description": "Checks app ideas against App Store data and finds abandoned apps, open niches and build plans." }]
+}
