@@ -44,6 +44,7 @@ The same server, plus a skill that looks up the numbers when you ask what app to
 | Ask | Tool |
 |---|---|
 | Is there room for an aquarium log app? | `check_app_idea` |
+| What do the other apps charge? | `check_app_idea` |
 | Which new apps by indie developers already sell? | `find_opportunities` |
 | Which popular apps have been abandoned? | `find_opportunities` |
 | What do users of this app complain about? | `get_opportunity` |
@@ -58,14 +59,15 @@ In Claude Code, `/mcp__appopportunity__build_app cross-stitch-tracker` hands a w
 
 ```text
 “aquarium log” in the App Store of the United States: open.
+No loved app gives it away.
 2 of the first 25 apps have 1,000+ ratings.
 Not updated for 12 months: 2 of 25. Median rating: 4.4 stars.
 
 The app with the most ratings whose name fits:
-- Fishi: Aquarium Manager: 4.6 stars, 601 ratings, updated 23 November 2026
+- Fishi: Aquarium Manager: 4.6 stars, 601 ratings, updated 23 November 2026. Price: From $4.99 a month or $19.99 a year
 
 Also in the results:
-- Aquarium Guide Fish Identifier: 4.2 stars, 13,844 ratings, updated 12 December 2026
+- Aquarium Guide Fish Identifier: 4.2 stars, 13,844 ratings, updated 12 December 2026. Price: Free, extras from $0.99
 - Paradise - Fish Aquarium: 4.6 stars, 3,570 ratings, updated 16 July 2026
 - Aquarimate: 4.4 stars, 626 ratings, updated 13 November 2026
 

@@ -9,7 +9,7 @@ The numbers come from the tools of the `appopportunity` MCP server.
 
 | Question | Tool |
 |---|---|
-| Is there room for this idea? Is it taken? | `check_app_idea`, with the idea as two to four search words and the country |
+| Is there room for this idea? Is it taken? What do the others charge? | `check_app_idea`, with the idea as two to four search words and the country |
 | What app should I build? Which apps are abandoned? | `find_opportunities` |
 | What do people dislike about this app or search? | `get_opportunity` |
 | Which app is worth building, with a plan? | `find_build_plans`, then `get_build_plan` |
@@ -17,7 +17,7 @@ The numbers come from the tools of the `appopportunity` MCP server.
 ## The answer
 
 1. Start with the result in one sentence: open, mixed or crowded, or the apps that were found.
-2. Show the numbers behind it, such as "1 of the first 25 apps has 1,000 or more ratings", and the names of the strongest apps with their ratings.
+2. Show the numbers behind it, such as "1 of the first 25 apps has 1,000 or more ratings", and the names of the strongest apps with their ratings and prices.
 3. Give the day of the data, which every answer of the tools has, and the link in its `source`.
 4. Say what the numbers do not show. Nobody outside Apple knows how many people search for something, so an open niche can also mean that nobody wants the app.
 5. Most people who ask build alone. Leave out what the iPhone already does by itself, such as a calculator or a timer, and what a large company gives away.
