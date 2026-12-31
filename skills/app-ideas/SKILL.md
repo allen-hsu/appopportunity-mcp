@@ -12,7 +12,6 @@ The numbers come from the tools of the `appopportunity` MCP server.
 | Is there room for this idea? Is it taken? | `check_app_idea`, with the idea as two to four search words and the country |
 | What app should I build? Which apps are abandoned? | `find_opportunities` |
 | What do people dislike about this app or search? | `get_opportunity` |
-| Which apps stopped being updated lately? | `get_weekly_issue` |
 | Which app is worth building, with a plan? | `find_build_plans`, then `get_build_plan` |
 
 ## The answer

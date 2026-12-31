@@ -1,6 +1,6 @@
 # AppOpportunity MCP server
 
-App Store data for people who build an iPhone app on their own. Ask your assistant whether an idea still has room, which popular apps nobody maintains, or what users of an app complain about.
+App Store data for people who build an iPhone app on their own. Ask your assistant whether an idea still has room, which new apps by indie developers already sell, or what users of an app complain about.
 
 Free, no sign-in, read-only. Five App Stores: United States, United Kingdom, Japan, Taiwan, Germany.
 
@@ -43,32 +43,31 @@ The same server, plus a skill that looks up the numbers when you ask what app to
 
 | Ask | Tool |
 |---|---|
-| Is there room for a darts scorer app? | `check_app_idea` |
+| Is there room for an aquarium log app? | `check_app_idea` |
+| Which new apps by indie developers already sell? | `find_opportunities` |
 | Which popular apps have been abandoned? | `find_opportunities` |
 | What do users of this app complain about? | `get_opportunity` |
-| Which apps in Japan stopped being updated lately? | `get_weekly_issue` |
 | Which app is worth building? | `find_build_plans` |
-| Show me the plan for the bowling score tracker. | `get_build_plan` |
+| Show me the plan for the cross stitch tracker. | `get_build_plan` |
 
-In Claude Code, `/mcp__appopportunity__build_app bowling-score-tracker` hands a whole plan to your assistant and starts building. With the plugin, the command is `/mcp__plugin_appopportunity_appopportunity__build_app`.
+In Claude Code, `/mcp__appopportunity__build_app cross-stitch-tracker` hands a whole plan to your assistant and starts building. With the plugin, the command is `/mcp__plugin_appopportunity_appopportunity__build_app`.
 
 ## An answer
 
-> Is there room for a darts scorer app?
+> Is there room for an aquarium log app?
 
 ```text
-“darts scorer” in the App Store of the United States: open.
-5 of the first 25 apps have 1,000+ ratings.
-Not updated for 12 months: 4 of 25. Median rating: 4.8 stars.
+“aquarium log” in the App Store of the United States: open.
+2 of the first 25 apps have 1,000+ ratings.
+Not updated for 12 months: 2 of 25. Median rating: 4.4 stars.
 
-Strongest apps whose name fits, by number of ratings:
-- Simple Darts Scoreboard: 4.8 stars, 8,748 ratings, updated 7 September 2020
-- Darts Scoreboard: Scorekeeper: 4.8 stars, 2,879 ratings, updated 17 December 2026
-- Score Darts: Scorekeeper: 4.8 stars, 1,061 ratings, updated 19 December 2026
+The app with the most ratings whose name fits:
+- Fishi: Aquarium Manager: 4.6 stars, 601 ratings, updated 23 November 2026
 
 Also in the results:
-- Pro Darts 2027: 4.6 stars, 5,276 ratings, updated 27 November 2026
-- DartCounter: 4.8 stars, 2,126 ratings, updated 25 December 2026
+- Aquarium Guide Fish Identifier: 4.2 stars, 13,844 ratings, updated 12 December 2026
+- Paradise - Fish Aquarium: 4.6 stars, 3,570 ratings, updated 16 July 2026
+- Aquarimate: 4.4 stars, 626 ratings, updated 13 November 2026
 
 This does not show demand. Apple does not publish search volume, and an open niche can also mean that nobody wants it.
 App Store data from 31 December 2026.
