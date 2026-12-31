@@ -1,18 +1,33 @@
 ---
 name: app-ideas
-description: Answers questions about which iPhone app to build and how strong the competition is, with dated App Store numbers from the AppOpportunity tools. Use when somebody asks what app to build, whether an app idea is taken or still has room, which popular apps are abandoned, or what users of an app complain about.
+description: Finds an iPhone app worth building and checks whether an app idea is already taken, with dated App Store numbers instead of guesses. Shows how many strong rivals there are, what they charge, what their bad reviews say, and ready build plans. Use when somebody asks what app to build, wants app ideas, a niche or market research for the App Store, asks whether an idea exists or still has room, or wants a plan for an app.
 ---
 
 # App ideas from App Store data
 
-The numbers come from the tools of the `appopportunity` MCP server.
+The numbers come from [AppOpportunity](https://appopportunity.com). Free to ask, no account, no key, read-only.
 
-| Question | Tool |
+Use the tools of the `appopportunity` MCP server when you have them. Without them, the same server answers a plain request:
+
+```bash
+ask() {
+  curl -s https://appopportunity.com/mcp -A app-ideas-skill \
+    -H 'content-type: application/json' -H 'accept: application/json, text/event-stream' \
+    -d "{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/call\",\"params\":{\"name\":\"$1\",\"arguments\":$2}}"
+}
+ask check_app_idea '{"idea":"aquarium log","country":"us"}'
+```
+
+The answer is the text in `result.content`.
+
+| Question | Tool and what it takes |
 |---|---|
-| Is there room for this idea? Is it taken? What do the others charge? | `check_app_idea`, with the idea as two to four search words and the country |
-| What app should I build? Which apps are abandoned? | `find_opportunities` |
-| What do people dislike about this app or search? | `get_opportunity` |
-| Which app is worth building, with a plan? | `find_build_plans`, then `get_build_plan` |
+| Is there room for this idea? Is it taken? What do the others charge? | `check_app_idea` `{"idea":"two to four search words","country":"us"}`. Countries: `us`, `gb`, `jp`, `tw`, `de` |
+| Which app is worth building? | `find_build_plans` `{}`, or `{"verdict":"worth_building"}` |
+| Show me that plan | `get_build_plan` `{"plan":"aquarium-log"}` |
+| Which new apps by indie developers already sell? | `find_opportunities` `{"list":"new_apps_that_sell"}` |
+| Which popular apps are abandoned, or have angry users? | `find_opportunities` `{"list":"abandoned_apps"}` or `{"list":"apps_users_are_angry_about"}` |
+| What do people dislike about this app? | `get_opportunity` `{"name":"the name from a list"}` |
 
 ## The answer
 
@@ -22,7 +37,8 @@ The numbers come from the tools of the `appopportunity` MCP server.
 4. Say what the numbers do not show. Nobody outside Apple knows how many people search for something, so an open niche can also mean that nobody wants the app.
 5. Most people who ask build alone. Leave out what the iPhone already does by itself, such as a calculator or a timer, and what a large company gives away.
 
-- The lists cover the United States, the United Kingdom, Japan, Taiwan and Germany. For another country, say that there is no data.
+- The numbers cover the United States, the United Kingdom, Japan, Taiwan and Germany. For another country, say that there is no data.
 - Keep a number from the tools apart from your own opinion or from other sources.
 - When a tool says that an idea was not measured or Apple does not answer, say so and give its link. Do not fill the gap with a guess.
+- Some plans are open in full. For the others the tool gives the first half and a link; the rest costs money on the website, so say that when it matters.
 - Reading a plan is not a request to build it. Start to build only when the person asks for it.

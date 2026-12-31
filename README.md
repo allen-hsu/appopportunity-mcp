@@ -39,6 +39,14 @@ The same server, plus a skill that looks up the numbers when you ask what app to
 /plugin install appopportunity@appopportunity
 ```
 
+### Or only the skill
+
+For Claude Code, Cursor, Codex and others. It asks the server by itself, nothing else to set up.
+
+```bash
+npx skills add allen-hsu/appopportunity-mcp
+```
+
 ## What you can ask
 
 | Ask | Tool |
