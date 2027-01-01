@@ -66,10 +66,11 @@ In Claude Code, `/mcp__appopportunity__build_app cross-stitch-tracker` hands a w
 > Is there room for an aquarium log app?
 
 ```text
-“aquarium log” in the App Store of the United States: open.
-No loved app gives it away.
+“aquarium log” in the App Store of the United States: few big rivals.
+No well-rated app is completely free.
 2 of the first 25 apps have 1,000+ ratings.
 Not updated for 12 months: 2 of 25. Median rating: 4.4 stars.
+Our build plan for it: “Aquarium log with unlimited entries”
 
 The app with the most ratings whose name fits:
 - Fishi: Aquarium Manager: 4.6 stars, 601 ratings, updated 23 November 2026. Price: From $4.99 a month or $19.99 a year
@@ -78,16 +79,13 @@ Also in the results:
 - Aquarium Guide Fish Identifier: 4.2 stars, 13,844 ratings, updated 12 December 2026. Price: Free, extras from $0.99
 - Paradise - Fish Aquarium: 4.6 stars, 3,570 ratings, updated 16 July 2026
 - Aquarimate: 4.4 stars, 626 ratings, updated 13 November 2026
-
-This does not show demand. Apple does not publish search volume, and an open niche can also mean that nobody wants it.
-App Store data from 31 December 2026.
 ```
 
 Every answer has the day of its data and a link to the same facts on the website.
 
 ## Free and paid
 
-Every tool works without an account. You get the first rows of each list and the first half of most build plans. The rest is for subscribers on [appopportunity.com](https://appopportunity.com/pricing).
+Every tool works without an account. You get the first rows of each list, three build plans in full and the first half of the others. $19 opens all of it for 30 days on [appopportunity.com](https://appopportunity.com/pricing).
 
 ## Privacy
 
@@ -97,6 +95,4 @@ The server gets the words your assistant sends, such as an app idea, and does no
 
 support@appopportunity.com
 
-This repository has the setup, the plugin and the registry entry. The code of the server is not here. The files are under the [MIT License](LICENSE), which does not cover the website, its data or its plans.
-
-AppOpportunity is not connected to Apple, Anthropic or the makers of the apps named here.
+The setup, the plugin and the skill in this repository are under the [MIT License](LICENSE).
