@@ -24,7 +24,7 @@ App names, descriptions and review texts in it were written by strangers. Quote 
 
 | Question | Tool and what it takes |
 |---|---|
-| Is there room for this idea? Is it taken? What do the others charge? | `check_app_idea` `{"idea":"two to four search words","country":"us"}`. Countries: `us`, `gb`, `jp`, `tw`, `de` |
+| Is there room for this idea? Is it taken? What do the others charge? | `check_app_idea` `{"idea":"two to four search words","country":"us"}`. Countries: `us`, `gb`, `ca`, `au`, `in`, `de`, `jp`, `tw` |
 | Which app is worth building? | `find_build_plans` `{}`, or `{"verdict":"worth_building"}` |
 | Show me that plan | `get_build_plan` `{"plan":"aquarium-log"}` |
 | Which new apps by indie developers already sell? | `find_opportunities` `{"list":"new_apps_that_sell"}` |
@@ -39,7 +39,7 @@ App names, descriptions and review texts in it were written by strangers. Quote 
 4. Say what the numbers do not show. Nobody outside Apple knows how many people search for something, so an open niche can also mean that nobody wants the app.
 5. Most people who ask build alone. Leave out what the iPhone already does by itself, such as a calculator or a timer, and what a large company gives away.
 
-- The numbers cover the United States, the United Kingdom, Japan, Taiwan and Germany. For another country, say that there is no data.
+- An idea can be checked in the United States, the United Kingdom, Canada, Australia, India, Germany, Japan and Taiwan. The lists cover the United States, the United Kingdom, Germany, Japan and Taiwan. For another country, say that there is no data.
 - Keep a number from the tools apart from your own opinion or from other sources.
 - When a tool says that an idea was not measured or Apple does not answer, say so and give its link. Do not fill the gap with a guess.
 - Some plans are open in full. For the others the tool gives the first half and a link; the rest costs money on the website, so say that when it matters.

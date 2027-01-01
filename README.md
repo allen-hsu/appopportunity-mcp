@@ -2,7 +2,7 @@
 
 App Store data for people who build an iPhone app on their own. Ask your assistant whether an idea still has room, which new apps by indie developers already sell, or what users of an app complain about.
 
-Free, no sign-in, read-only. Five App Stores: United States, United Kingdom, Japan, Taiwan, Germany.
+Free, no sign-in, read-only. Checks an idea in eight App Stores: United States, United Kingdom, Canada, Australia, India, Germany, Japan, Taiwan.
 
 ```text
 https://appopportunity.com/mcp
@@ -82,6 +82,14 @@ Also in the results:
 ```
 
 Every answer has the day of its data and a link to the same facts on the website.
+
+## Then build it
+
+[build-ios-app](https://github.com/allen-hsu/build-ios-app) is our free skill for that. It turns a plan into a tested Xcode project.
+
+```bash
+npx skills add allen-hsu/build-ios-app
+```
 
 ## Free and paid
 
