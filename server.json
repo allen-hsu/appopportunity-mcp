@@ -3,7 +3,7 @@
   "name": "com.appopportunity/app-ideas",
   "title": "AppOpportunity: app ideas from App Store data",
   "description": "Check an app idea, find abandoned apps and open niches, and read plans for apps worth building.",
-  "version": "1.11.0",
+  "version": "1.13.0",
   "websiteUrl": "https://appopportunity.com/connect",
   "repository": {
     "url": "https://github.com/allen-hsu/appopportunity-mcp",

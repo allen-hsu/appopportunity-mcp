@@ -2,7 +2,7 @@
 
 App Store data for people who build an iPhone app on their own. Ask your assistant whether an idea still has room, which new apps by indie developers already sell, or what users of an app complain about.
 
-Free, no sign-in, read-only. Checks an idea in eight App Stores: United States, United Kingdom, Canada, Australia, India, Germany, Japan, Taiwan.
+Free, no sign-in, read-only. Checks an idea in nine App Stores: United States, United Kingdom, Canada, Australia, India, Germany, Japan, South Korea, Taiwan.
 
 ```text
 https://appopportunity.com/mcp
@@ -67,10 +67,10 @@ In Claude Code, `/mcp__appopportunity__build_app cross-stitch-tracker` hands a w
 
 ```text
 “aquarium log” in the App Store of the United States: few big rivals.
-No well-rated app is completely free.
-2 of the first 25 apps have 1,000+ ratings.
-Not updated for 12 months: 2 of 25. Median rating: 4.4 stars.
-Our build plan for it: “Aquarium log with unlimited entries”
+Well-rated apps charge money
+Apps with 1,000+ ratings: 2 of the top 25
+New in the last 6 months: 7 of 25. Not updated for 12 months: 2 of 25. Median rating: 4.4 stars.
+Our build plan for it: “Aquarium log”
 
 The app with the most ratings whose name fits:
 - Fishi: Aquarium Manager: 4.6 stars, 601 ratings, updated 23 November 2026. Price: From $4.99 a month or $19.99 a year
