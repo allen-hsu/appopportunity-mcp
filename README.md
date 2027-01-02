@@ -16,10 +16,22 @@ https://appopportunity.com/mcp
 claude mcp add --transport http --scope user appopportunity https://appopportunity.com/mcp
 ```
 
+**Codex**
+
+```bash
+codex mcp add appopportunity --url https://appopportunity.com/mcp
+```
+
 **Cursor**, in `~/.cursor/mcp.json`
 
 ```json
 { "mcpServers": { "appopportunity": { "url": "https://appopportunity.com/mcp" } } }
+```
+
+**Antigravity**
+
+```bash
+agy mcp add appopportunity https://appopportunity.com/mcp
 ```
 
 **VS Code**
@@ -41,7 +53,7 @@ The same server, plus a skill that looks up the numbers when you ask what app to
 
 ### Or only the skill
 
-For Claude Code, Cursor, Codex and others. It asks the server by itself, nothing else to set up.
+For Claude Code, Codex, Cursor, Antigravity and others. It asks the server by itself, nothing else to set up.
 
 ```bash
 npx skills add allen-hsu/appopportunity-mcp
